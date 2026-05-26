@@ -223,13 +223,7 @@ python phase6_crm/export_hubspot.py    # push direct via API HubSpot
 
 ---
 
-## Points légaux — RGPD
 
-- **Base légale :** intérêt légitime (art. 6.1.f) pour la prospection BtoB
-- **Premier email :** mentionner la source de collecte + lien de désinscription
-- **Droit d'opposition :** passer `statut_crm` à `Opt-out` immédiatement, ne plus recontacter
-- **Durée de conservation :** 3 ans maximum depuis le dernier contact
-- **Moyen-Orient :** vérifier conformité PDPL 2021 (EAU) avant envoi depuis la France
 
 ---
 
